@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+    content="width=device-width, initial-scale=1.0">
+
+    <title>Signup - ResumeNova AI</title>
+
+    <link rel="stylesheet"
+    href="{{ url_for('static', filename='css/style.css') }}">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+
+    <div class="form-container">
+
+        <h1 class="premium-title">
+
+            <i class="fa-solid fa-user-plus"></i>
+
+            Signup
+
+        </h1>
+
+        <form action="/signup" method="POST">
+
+            <input
+            type="text"
+            name="name"
+            placeholder="Enter Name"
+            required>
+
+            <input
+            type="email"
+            name="email"
+            placeholder="Enter Email"
+            required>
+
+            <input
+            type="password"
+            name="password"
+            placeholder="Enter Password"
+            required>
+
+            <button type="submit">
+
+                <i class="fa-solid fa-user-plus"></i>
+
+                Signup
+
+            </button>
+
+        </form>
+
+        <br>
+
+        <p>
+
+            Already have an account?
+
+            <a href="/login" class="auth-link">
+
+                Login Here
+
+            </a>
+
+        </p>
+
+    </div>
+
+</body>
+
+</html>

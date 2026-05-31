@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+    content="width=device-width, initial-scale=1.0">
+
+    <title>ResumeNova AI</title>
+
+    <link rel="stylesheet"
+    href="{{ url_for('static', filename='css/style.css') }}">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+
+    <div class="form-container">
+
+        <!-- HEADING -->
+
+        <h1 class="premium-title">
+
+            <i class="fa-solid fa-wand-magic-sparkles"></i>
+
+            ResumeNova AI
+
+        </h1>
+
+        <!-- FORM -->
+
+        <form onsubmit="return false;">
+
+            <!-- TEMPLATE -->
+
+            <select id="templateSelect">
+
+                <option value="template1">
+                    Template 1
+                </option>
+
+                <option value="template2">
+                    Template 2
+                </option>
+
+            </select>
+
+            <!-- NAME -->
+
+            <input type="text"
+            id="name"
+            placeholder="Full Name">
+
+            <!-- EMAIL -->
+
+            <input type="email"
+            id="email"
+            placeholder="Email">
+
+            <!-- PHONE -->
+
+            <input type="text"
+            id="phone"
+            placeholder="Phone Number">
+
+            <!-- PHOTO -->
+
+            <input type="file"
+            id="photo">
+
+            <!-- SKILLS -->
+
+            <textarea id="skills"
+            placeholder="Skills"></textarea>
+
+            <!-- SKILL SUGGESTIONS -->
+
+            <div id="suggestions"></div>
+
+            <!-- EDUCATION -->
+
+            <textarea id="education"
+            placeholder="Education"></textarea>
+
+            <!-- EXPERIENCE -->
+
+            <textarea id="experience"
+            placeholder="Experience"></textarea>
+
+            <!-- SUMMARY -->
+
+            <textarea id="summary"
+            placeholder="Professional Summary"></textarea>
+
+            <!-- AI SUMMARY -->
+
+            <button type="button"
+            id="generateSummaryBtn">
+
+                Generate AI Summary
+
+            </button>
+
+            <!-- ATS SCORE -->
+
+            <br><br>
+
+            <button type="button"
+            id="atsBtn">
+
+                Check ATS Score
+
+            </button>
+
+            <h2 id="atsScore"></h2>
+
+            <!-- GENERATE -->
+
+            <button type="submit">
+
+                Generate Resume
+
+            </button>
+
+            <!-- DOWNLOAD -->
+
+            <button type="button"
+            id="downloadBtn">
+
+                Download PDF
+
+            </button>
+
+            <!-- SAVE -->
+
+            <button type="button"
+            id="saveBtn">
+
+                Save Resume
+
+            </button>
+
+            <br><br>
+
+            <!-- VIEW SAVED -->
+
+            <a href="/my_resumes">
+
+                <button type="button">
+
+                    View Saved Resumes
+
+                </button>
+
+            </a>
+
+        </form>
+
+        <!-- RESUME PREVIEW -->
+
+        <div class="preview template1"
+        id="resumePreview">
+
+            <img id="previewPhoto"
+            width="120">
+
+            <h2 id="previewName"></h2>
+
+            <p id="previewEmail"></p>
+
+            <p id="previewPhone"></p>
+
+            <hr>
+
+            <h3>Skills</h3>
+
+            <p id="previewSkills"></p>
+
+            <h3>Education</h3>
+
+            <p id="previewEducation"></p>
+
+            <h3>Experience</h3>
+
+            <p id="previewExperience"></p>
+
+            <h3>Professional Summary</h3>
+
+            <p id="previewSummary"></p>
+
+        </div>
+
+    </div>
+
+    <!-- JSPDF -->
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+
+    <!-- SCRIPT -->
+
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+
+</body>
+
+</html>
